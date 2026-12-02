@@ -1,5 +1,9 @@
 # llm-provider-adapter
 
+[![CI](https://github.com/0xHooman/llm-provider-adapter/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/llm-provider-adapter/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 One chat and tool-calling interface over **Claude, OpenAI and Gemini**. You write messages and tools once, in the OpenAI format, and switch providers with a setting rather than a rewrite.
 
 It was extracted from a production CRM, where the same assistant code runs on whichever provider a customer has configured.
