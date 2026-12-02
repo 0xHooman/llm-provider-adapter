@@ -1,0 +1,28 @@
+{
+  "name": "llm-provider-adapter",
+  "version": "1.0.0",
+  "description": "One chat + tool-calling interface over Claude, OpenAI and Gemini, with prompt caching, image input and a safe tool loop.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+  },
+  "keywords": ["llm", "claude", "anthropic", "openai", "gemini", "tool-calling", "function-calling"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "*",
+    "@google/generative-ai": "*",
+    "openai": "*"
+  },
+  "peerDependenciesMeta": {
+    "@anthropic-ai/sdk": { "optional": true },
+    "@google/generative-ai": { "optional": true },
+    "openai": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
